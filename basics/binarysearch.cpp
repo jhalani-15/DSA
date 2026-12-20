@@ -123,46 +123,201 @@
 // }
     
 //2.0
-#include<iostream>
+// #include<iostream>
+// using namespace std;
+// int binarysearch(int key, int arr[],int size){
+//     int start=0;
+//     int end=size-1;
+//     int mid=(start+end)/2;
+
+// while(start<=end){
+//     if(key==arr[mid]){
+//         return mid;
+//     }
+//     if(key>arr[mid]){
+//         start=mid+1;}
+// else{
+// end=mid-1;}
+// mid=(start+end)/2;
+
+//     }
+//     return -1;
+
+// }
+// int main(){
+// int even[6]={2,4,6,8,12,18};
+// int odd[5]={3,8,11,14,16};
+// int index= binarysearch(12,even,6);
+// cout<<"index of 12 is"<<index<<endl;
+
+// return 0;
+// }
+
+
+
+//first occurance
+// #include<iostream>
+// using namespace std;
+// int firstocurrance(int arr[],int key,int size){
+//    int start=0;
+//     int end=size-1;
+//     int ans=-1;
+//     int mid=start+(end-start)/2;
+//     while(end>=start){
+//         if(arr[mid]==key){
+// ans=mid;
+// end=mid-1;
+//         }
+//         else if(arr[mid]<=key){
+// start=mid+1;
+//         }
+//         else{
+// end=mid-1;
+//         }
+//          mid=start+(end-start)/2;
+//     }
+//     return ans;
+// }
+// int lastocurrance(int arr[],int key,int size){
+//    int start=0;
+//     int end=size-1;
+//     int ans=-1;
+//     int mid=start+(end-start)/2;
+//     while(end>=start){
+//         if(arr[mid]==key){
+// ans=mid;
+// start=mid+1;
+//         }
+//         else if(arr[mid]<=key){
+// start=mid+1;
+//         }
+//         else{
+// end=mid-1;
+//         }
+//          mid=start+(end-start)/2;
+//     }
+//     return ans;
+// }
+
+// int main(){
+//     int even[5]={1,2,3,3,5};
+//     cout<<"first occurance is:"<<firstocurrance(even,3,5)<<endl<<"last occurance is:"<<lastocurrance(even,3,5);
+// return 0;
+// }
+
+//total number of occurance
+// #include<iostream>
+// using namespace std;
+// int firstocurrance(int arr[],int key,int size){
+//    int start=0;
+//     int end=size-1;
+//     int ans=-1;
+//     int mid=start+(end-start)/2;
+//     while(end>=start){
+//         if(arr[mid]==key){
+// ans=mid;
+// end=mid-1;
+//         }
+//         else if(arr[mid]<=key){
+// start=mid+1;
+//         }
+//         else{
+// end=mid-1;
+//         }
+//          mid=start+(end-start)/2;
+//     }
+//     return ans;
+// }
+// int lastocurrance(int arr[],int key,int size){
+//    int start=0;
+//     int end=size-1;
+//     int ans=-1;
+//     int mid=start+(end-start)/2;
+//     while(end>=start){
+//         if(arr[mid]==key){
+// ans=mid;
+// start=mid+1;
+//         }
+//         else if(arr[mid]<=key){
+// start=mid+1;
+//         }
+//         else{
+// end=mid-1;
+//         }
+//          mid=start+(end-start)/2;
+//     }
+//     return ans;
+// }
+// int main(){
+//     int even[8]={2,3,5,5,5,5,6,7};
+//     int a=lastocurrance(even,5,8);
+//     int b= firstocurrance(even,5,8);
+//     cout<<"Total number of occurance :"<<a-b+1<<endl;
+
+//     return 0;
+// }
+
+
+//find pivot in array
+// #include<iostream>
+// using namespace std;
+// int findpivot(int arr[],int n){
+//     int s=0;
+//     int e=n-1;
+//     int mid=s+(e-s)/2;
+//     int ans=-1;
+//     while(s<e){
+//         if(arr[0]<=arr[mid]){
+//             s=mid+1;
+//         }
+//         else{
+//             e=mid;
+//         }
+//         mid=s+(e-s)/2;
+//     }
+
+// return mid;
+// }
+
+// int main(){
+//     int even[5]={3,8,10,17,1};
+//     cout<<"Pivot element is:"<<findpivot(even,5)<<endl;
+
+//     return 0;
+
+// }
+
+//sqaure rrot intezer
+#include <iostream>
 using namespace std;
-int binarysearch(int key, int arr[],int size){
-    int start=0;
-    int end=size-1;
-    int mid=(start+end)/2;
-
-while(start<end){
-    if(key==arr[mid]){
-        return mid;
-    }
-    if(key>arr[mid]){
-        start=mid+1;}
-else{
-end=mid-1;}
-mid=(start+end)/2;
+int sqrt(int t){
+    int s=0;
+    int e=t;
+    int ans=-1;
+    int mid =s+(e-s)/2;
+    while(s<=e){
+        if(mid*mid==t){
+            ans=mid;
+        }
+    if(mid*mid<t){
+        ans=mid;
+        s=mid+1;
 
     }
-    return -1;
-
+    else{
+        e=mid-1;
+    }
+mid=s+(e-s)/2;
 }
+return ans;
+}
+
 int main(){
-int even[6]={2,4,6,8,12,18};
-int odd[5]={3,8,11,14,16};
-int index= binarysearch(12,even,6);
-cout<<"index of 12 is"<<index<<endl;
 
-return 0;
+    cout<<"sqaure root is:"<<sqrt(35);
+
+    return 0;
 }
-
-
-
-
-
-
-
-
-
-
-
 
 
 
