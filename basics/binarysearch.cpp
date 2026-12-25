@@ -288,36 +288,134 @@
 // }
 
 //sqaure rrot intezer
-#include <iostream>
-using namespace std;
-int sqrt(int t){
-    int s=0;
-    int e=t;
-    int ans=-1;
-    int mid =s+(e-s)/2;
-    while(s<=e){
-        if(mid*mid==t){
-            ans=mid;
-        }
-    if(mid*mid<t){
-        ans=mid;
-        s=mid+1;
+// #include <iostream>
+// using namespace std;
+// int sqrt(int t){
+//     int s=0;
+//     int e=t;
+//     int ans=-1;
+//     int mid =s+(e-s)/2;
+//     while(s<=e){
+//         if(mid*mid==t){
+//             ans=mid;
+//         }
+//     if(mid*mid<t){
+//         ans=mid;
+//         s=mid+1;
 
-    }
-    else{
-        e=mid-1;
-    }
-mid=s+(e-s)/2;
-}
-return ans;
-}
+//     }
+//     else{
+//         e=mid-1;
+//     }
+// mid=s+(e-s)/2;
+// }
+// return ans;
+// }
 
-int main(){
+// int main(){
 
-    cout<<"sqaure root is:"<<sqrt(35);
+//     cout<<"sqaure root is:"<<sqrt(35);
 
-    return 0;
-}
+//     return 0;
+// }
+
+
+//float value of quare root intezer
+
+
+// #include <iostream>
+// using namespace std;
+// int sqrt(int t){
+//     int s=0;
+//     int e=t;
+//     int ans=-1;
+//     int mid =s+(e-s)/2;
+//     while(s<=e){
+//         if(mid*mid==t){
+//             ans=mid;
+//         }
+//     if(mid*mid<t){
+//         ans=mid;
+//         s=mid+1;
+
+//     }
+//     else{
+//         e=mid-1;
+//     }
+// mid=s+(e-s)/2;
+// }
+// return ans;
+// }
+// double floatvalue(int n , int precision,int tempsol){
+//     int factor=1;
+//     double ans=tempsol;
+//     for(int i=0;i<precision;i++){
+//         factor=factor/10;
+//         for(double j=0;j*j<n;j=j+factor){
+//             ans=j;
+            
+//         }
+//     }
+// }
+
+// int main(){
+//     int n;
+// cin>>n;
+//     int tempsol=sqrt(n);
+//     cout<<"Square root is"<<floatvalue(n,3,tempsol);
+
+//     return 0;
+// }
+
+
+//book allocation
+
+
+// bool isPossible(vector<int> arr, int n , int m,int mid){
+//     int studentcount=1;
+//     int pagesum=0;
+//     for(int i=0;i<n;i++){
+//         if(pagesum + arr[i]<=mid){
+//             pagesum+=arr[i];
+//         }
+//         else{
+//             studentcount++;
+//             if (studentcount>m || arr[i]>mid){
+//                 return false;
+//             }
+        
+//             pagesum=arr[i];
+//         }
+    
+//     }
+//         return true;
+// }
+
+
+
+
+
+
+// int s=0;
+// int sum =0;
+// for(int i=0;i<n;i++){
+//     sum=sum +arr[i];
+// }
+// int e=sum;
+// int mid=s+(e-s)/2;
+// int ans=-1;
+// while(s<=e){
+//     if(isPossible(arr,n,m,mid)){
+//         ans=mid;
+//         e=mid-1;
+//     }
+//     else{
+//         s=mid+1;
+//     }
+//     mid=s+(e-s)/2;
+// }
+// return ans;
+//painters problem
 
 
 
